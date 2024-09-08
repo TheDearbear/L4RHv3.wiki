@@ -13,7 +13,7 @@ Execution mode is selected using one simple rule: if string contains **ONLY** Co
 | `:` | Start Args | This is optional symbol that is used to pass arguments to function. | `$find:id=0xB3300000/`, `$rfind:id=0x00134003,max_backtrace=1/`, `$find:id=0xB3300000/` |
 | `,` | Next Arg | Indicator of starting new argument in arguments list of function call. | `$rfind:id=0x00134003,max_backtrace=1/`, `$rfind:id=0x00134002,max_backtrace=1/.NumSolids`, `$current:test1=1,test2=2,test3=3,test4=4/` |
 | `.` | Accessor | Symbol for accessing field with name, that follows after that it. | `$current/.Width`, `$find:id=0x33310001/.Version`, `$current/.Next.NumTexturePacks` |
-| `=` | Key-Value Separator | Separator of key and value in current function's argument | `$global:arg1=0,arg2=1,arg3=/`, `$rfind:id=0x00134003,max_backtrace=1/`, `$rfind:id=0x00134002,max_backtrace=1/` |
+| `=` | Key-Value Separator | Separator of key and value in current function's argument | `$global:arg1=0,arg2=1,arg3="foo"/`, `$rfind:id=0x00134003,max_backtrace=1/`, `$rfind:id=0x00134002,max_backtrace=1/` |
 
 # Syntax
 ## Types
