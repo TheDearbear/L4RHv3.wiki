@@ -1,7 +1,7 @@
 # Execution Modes
 First of all, CI Scripts can work in two modes:
   1. **Formatter**: CIS will be replaced with it's returned value inside your string. Result will have type of *string*.
-  2. **Evaluation**: CIS will be evaluated. Result will have *same type as the result of CIS*.
+  2. **Evaluation**: CIS will be evaluated. Result will have type of *ReferencedValue*.
 
 Execution mode is selected using one simple rule: if string contains **ONLY** Context Inline Script, then *evaluation* mode is used, otherwise *formatter* is used.
 
