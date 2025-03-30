@@ -6,7 +6,7 @@
 | --decode | --decode | Runs script in decoding mode (Binary -> Raw values in JSON) |
 | --encode | --encode | Runs script in encoding mode (Raw values in JSON -> Binary) |
 | --disassemble | --disassemble | Runs script in disassembling mode |
-| --assemble | --assemble | Runs script in assembling mode \| **not yet fully implemented** |
+| --assemble | --assemble | Runs script in assembling mode |
 | --print | --print | Runs script in printing mode \| **not yet implemented** |
 | --compress-threshold | --compress-threshold=64 | Specifies minimal size (in bytes) of chunk's data required to compress it. Default value: 150. \| **Decode only** |
 | --even-broken | --even-broken | Tries to decode invalid chunk at the end of file (if present) \| **Decode only** |
